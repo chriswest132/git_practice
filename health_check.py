@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 cpu_usage = 85
 memory_usage = 92
 
